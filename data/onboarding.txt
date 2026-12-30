@@ -1,0 +1,16 @@
+Engineering Onboarding Guide
+
+Development setup:
+Install Node.js 22 or later and Git. Clone the team repository and run
+npm install to install project dependencies.
+
+Access:
+New engineers should request access to the source code repository and
+the project management board from their team lead.
+
+Code reviews:
+All changes must be submitted through a pull request. At least one
+teammate must approve the pull request before it can be merged.
+
+Support:
+For development environment issues, contact the engineering team lead.
